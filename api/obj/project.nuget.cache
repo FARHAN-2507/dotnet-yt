@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "wBEik4PcWo1frEIQuFcl2eHM6+jKelPF6FOQ/a7xafuLvcI1/n3bc+w2rtoyncrAZxcLaOP445nvb2hK02248w==",
+  "success": true,
+  "projectFilePath": "/home/farhan/Desktop/tasks/dotnet-yt/api/api.csproj",
+  "expectedPackageFiles": [
+    "/home/farhan/.nuget/packages/microsoft.aspnetcore.openapi/8.0.27/microsoft.aspnetcore.openapi.8.0.27.nupkg.sha512",
+    "/home/farhan/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/home/farhan/.nuget/packages/microsoft.openapi/1.6.14/microsoft.openapi.1.6.14.nupkg.sha512",
+    "/home/farhan/.nuget/packages/swashbuckle.aspnetcore/6.6.2/swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "/home/farhan/.nuget/packages/swashbuckle.aspnetcore.swagger/6.6.2/swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "/home/farhan/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.6.2/swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "/home/farhan/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.6.2/swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}
